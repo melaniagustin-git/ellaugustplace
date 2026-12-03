@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ellaugust — personalspace</title>
+
+  <!-- Open Graph: agar pratinjau link rapi saat dibagikan di WhatsApp / DM Instagram -->
+  <meta property="og:title" content="Nama Kamu — Personal Space &amp; Memory Archive" />
+  <meta property="og:description" content="Perkenalan singkat dan arsip momen kenangan bersama teman-teman." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Plus Jakarta Sans (UI modern) + Instrument Serif (editorial) + Caveat (caption Polaroid) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Aksen cahaya pastel halus di latar belakang -->
+  <div class="ambient-glow glow-pink" aria-hidden="true"></div>
+  <div class="ambient-glow glow-mint" aria-hidden="true"></div>
+
+  <div class="page-wrapper">
+   <!-- TOP BAR MINIMALIS -->
+    <nav class="topbar">
+      <div class="topbar-links">
+        <a href="#memory-section">album</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">instagram</a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github</a>
+      </div>
+    </nav>
+
+    <!-- BAGIAN 1: BIODATA (Gaya Editorial Mint Pink) -->
+    <header class="hero-card">
+      <div class="hero-grid">
+        <!-- Kolom Kiri: Judul, Pill Badge, Bio -->
+        <div class="hero-content-col">
+          <h1 class="hero-name">
+            Ellaugust <span class="italic-accent">Place </span><br />
+          </h1>
+          <div class="hero-pill">
+            &#9829; PERSONAL SPACE &amp; MEMORY ARCHIVE
+          </div>
+
+          <p class="hero-tagline">
+           Biruku ada padamu. 
+          <p>Aku ingin mengabadikannya dalam riuh yang bahkan mampu mengalahkan sunyi.</p>
+        </div>
+
+        <!-- Kolom Kanan: Foto Oval Bingkai Renda -->
+        <div class="hero-avatar-col">
+          <div class="avatar-lace">
+            <img
+              src="assets/images/profile.jpeg"
+              alt="Foto Profil"
+              class="avatar-img"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Strip Putih Bawah (Menyerupai bar statistik pada referensi) -->
+      <div class="hero-stats-strip">
+        <div class="stat-item">
+          <span class="stat-value">01</span>
+          <span class="stat-label">Hindia</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">02</span>
+          <span class="stat-label">Lomba Sihir</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">03</span>
+          <span class="stat-label">.Feast</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- BAGIAN 2: ALBUM MEMORI -->
+    <main class="memory-section" id="memory-section">
+      <!-- Tampilan 1: Daftar Sampul Album -->
+      <section id="album-list-view" class="view-panel">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow-label">Koleksi Pilihan</span>
+            <h2>Album Memori</h2>
+          </div>
+          <p class="section-sub">Pilih kategori album untuk membuka arsip foto Polaroid.</p>
+        </div>
+
+        <div id="album-grid" class="album-grid">
+          <!-- Kartu album akan diisi otomatis oleh js/app.js -->
+        </div>
+      </section>
+
+      <!-- Tampilan 2: Isi Foto Polaroid (muncul saat album diklik) -->
+      <section id="album-detail-view" class="view-panel hidden" aria-hidden="true">
+        <div class="detail-topbar">
+          <button id="back-to-albums" class="back-btn" type="button">
+            &larr; Semua Album
+          </button>
+          <div class="detail-heading">
+            <span class="eyebrow-label" id="detail-eyebrow">Arsip Album</span>
+            <h2 id="detail-title">Judul Album</h2>
+            <p id="detail-desc">Deskripsi singkat album.</p>
+          </div>
+        </div>
+
+        <div id="polaroid-grid" class="polaroid-grid">
+          <!-- Foto-foto Polaroid akan diisi otomatis oleh js/app.js -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Melani Agustin &mdash; Personal Space &amp; Memory Archive</p>
+    </footer>
+  </div>
+
+  <!-- Urutan script penting: data dulu (memories.js), baru logika (app.js) -->
+  <script src="js/memories.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
