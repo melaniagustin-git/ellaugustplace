@@ -49,6 +49,11 @@ const ALBUMS = [
         caption: "Ngopi sore sampai lupa waktu",
         date: "2026",
       },
+      {
+        src: "assets/images/shs-2.jpeg",
+        caption: "Ngopi sore sampai lupa waktu",
+        date: "2026",
+      },
     ],
   },
   {
